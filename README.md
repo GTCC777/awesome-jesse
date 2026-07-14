@@ -38,6 +38,7 @@
 - [qwpto/JesseTradingViewLightReport](https://github.com/qwpto/JesseTradingViewLightReport) - Generate a self contained html document with tradingview light to review results.
 - [johngriffin/jesse-data-import](https://github.com/johngriffin/jesse-data-import) - bulk import OHLCV data from CSV files to candles in Jesse.
 - [smamet/jesse-strategy-merger](https://github.com/smamet/jesse-strategy-merger) - Merge multiple strategies into one.
+- [GTCC777/jesse-x402](https://github.com/GTCC777/jesse-x402) - Consume pay-per-call (x402 micropayment) data APIs inside strategies: TTL-cached paid fetches with budget caps and point-in-time backtest replay from recorded CSVs.
 
 ## Articles
 - [Official Documentation](https://docs.jesse.trade/) - Please read first
